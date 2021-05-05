@@ -1,6 +1,6 @@
 # Welcome to the rpgheim wiki!
 
-## If you've already done modding with Jotunn before you can just use this, otherwise use the full tutorial.
+## If you've already done modding with Jotunn before you can just use this, otherwise use the [full tutorial](https://github.com/atravotum/rpgheim/wiki/Jotunn-ReadMe-Setup-Instructions).
 
 * To get started clone the repo.
 
