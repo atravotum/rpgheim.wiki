@@ -1,6 +1,8 @@
 # Welcome to the rpgheim wiki!
 
-* To get started clone the repo. 
+## If you've already done modding with Jotunn before you can just use this, otherwise use the full tutorial.
+
+* To get started clone the repo.
 
 ## Once you have it you'll need to do a few things before hand. 
 
