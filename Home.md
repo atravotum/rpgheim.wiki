@@ -4,7 +4,7 @@
 
 * To get started clone the repo.
 
-## Once you have it you'll need to do a few things before hand. 
+###  Once you have it you'll need to do a few things before hand. 
 
 * First one is to create a new file called **Enviornment.props** in the root of the rpgheim, where the .sln exists.
 Add the following into **Enviornment.props** file you just created. - Change the path to yours, as it says.
