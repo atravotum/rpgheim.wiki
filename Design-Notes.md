@@ -2,8 +2,8 @@ RPGHeim Prototype Design Notes
 ======================================
 # Classes
 1. ## Fighter:
-   * **Lv 1** - _+33% dmg passive (for player only)_
-   * **Lv 2** - _Rally War Cry (active ability, temporarily increases all nearby players stamina regen)_
+   * **Lv 1** - _+33% dmg passive, +75 carry weight passive (for player only)_
+   * **Lv 2** - _Rally War Cry, +50% stamina regen for 30 seconds (self/allies within 25 meters)_
    * **Lv 3** - _+50% block passive (for player only)_
    * **Lv 4** - _Strength Wielding (player can equip two handed weapons in one hand)_
    * **Lv 5** - _All weapon/shield skills always at Lv 100_
