@@ -2,10 +2,10 @@ RPGHeim Prototype Design Notes
 ======================================
 # Classes
 1. ## Fighter:
-   * **Lv 1** - _+20% dmg passive (for player only)_
+   * **Lv 1** - _+33% dmg passive (for player only)_
    * **Lv 2** - _Rally War Cry (active ability, temporarily increases all nearby players stamina regen)_
    * **Lv 3** - _+50% block passive (for player only)_
-   * **Lv 4** - _Dual Wielding w/Parry Bonus (for player only)_
+   * **Lv 4** - _Strength Wielding (player can equip two handed weapons in one hand)_
    * **Lv 5** - _All weapon/shield skills always at Lv 100_
 
 2. ## Healer:
@@ -73,7 +73,7 @@ RPGHeim Prototype Design Notes
 
 # Hud Modifications
 1. ## Ability Bar
-   * _Addition of a new ability bar(s) that can be configured with learned abilities form this mod. Ability icons can be right clicked to activate, have a hotkey assigned to each slot, can be scrolled to on gamepad with left/right directional, any icon can be equipped to the forsake power slot (forsaken power slots will also be expanded to allow them to be set in this bar for re-equip at any time) and used as a quick cast from there as well, gamepad can activate with up directional like on other inventory slots_
+   * _Addition of a new ability bar(s) that can be configured with learned abilities from this mod. The goal is to give the player access to a decent sized pool of class related abilities and then let them combine them into a limited number of slots to create their preferred build/playstyles._
 
 2. ## Enemy Icons on Minimap
    * _In favor of the difficulty increase and to match other MMORPG formats enemies will now show on the minimap unless in stealth mode or they have some other type of perk/buff/feature/trait that makes them not show (might introduce a radar ghost buff for example for elites, idk yet)_
