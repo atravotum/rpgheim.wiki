@@ -88,6 +88,10 @@ RPGHeim Prototype Design Notes
 3. ## Scripted World Events
    * _Random events that play out in the world that players can join and complete for rewards. Some ideas are rescue NPC events, kill elite/minions mob events, maybe some little scripted stuff if we are feeling froggy_
 
+# Combat Modifications
+1. ## Elemental Combat System/Tweaks
+   * _Add new elemental types/status effects into the game that interact with each other. (For example water damage reduced on burning targets, but increased on shocked targets, etc.)_
+
 # 3rd Party Mod Integrations/Modifications
 1. ## Epic Loot
    * _Integration with all the new items from this mod_
