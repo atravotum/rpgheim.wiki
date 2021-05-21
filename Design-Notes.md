@@ -88,6 +88,10 @@ RPGHeim Prototype Design Notes
 3. ## Scripted World Events
    * _Random events that play out in the world that players can join and complete for rewards. Some ideas are rescue NPC events, kill elite/minions mob events, maybe some little scripted stuff if we are feeling froggy_
 
+# Gameplay Modifications
+1. ## Death Reworks
+   * _Change of the death mechanics to prevent the player from automatically respawning. Instead they will be able to spectate over their body, and after a short timer choose to respawn or they can choose to use a new rez item (if carrying one) or they can be resurrected via spells or items from other players (only if they haven't choosen to respawn yet)_
+
 # Combat Modifications
 1. ## Elemental Combat System/Tweaks
    * _Add new elemental types/status effects into the game that interact with each other. (For example water damage reduced on burning targets, but increased on shocked targets, etc.)_
